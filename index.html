@@ -16,9 +16,9 @@
             flex-direction: column;
             min-height: 100vh;
         }
-        .container { width: 90%; max-width: 1200px; margin: 0 auto; }
+        .container { width: 90%; max-width: 1400px; margin: 0 auto; }
         
-        /* Color Variables */
+        /* Color Variables - Patriotic Theme */
         :root {
             --navy-blue: #003366;
             --medium-blue: #004a8f;
@@ -28,6 +28,7 @@
             --white: #ffffff;
             --light-gray: #f4f4f4;
             --dark-gray: #2c3e50;
+            --sidebar-bg: #f0f4f8;
         }
 
         /* Header */
@@ -49,16 +50,12 @@
                         url('washakiecounty.jpg') center/cover no-repeat;
             color: var(--white); 
             text-align: center; 
-            padding: 4rem 1rem; 
+            padding: 7rem 1rem; 
             position: relative;
         }
         .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; text-shadow: 1px 1px 3px rgba(0,0,0,0.3); }
         .hero p { font-size: 1.2rem; margin-bottom: 1rem; opacity: 0.95; }
-        .search-box { max-width: 600px; margin: 2rem auto; display: flex; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
-        .search-box input { width: 70%; padding: 1rem; border: none; font-size: 1rem; }
-        .search-box button { width: 30%; padding: 1rem; background: var(--patriotic-red); color: var(--white); border: none; font-size: 1rem; font-weight: bold; cursor: pointer; transition: background 0.3s ease; }
-        .search-box button:hover { background: #a50c36; }
-
+        
         /* Alert Bar */
         .alert-bar { 
             background: var(--light-red); 
@@ -70,16 +67,158 @@
         }
         .alert-bar a { color: var(--patriotic-red); font-weight: bold; }
 
+        /* Main Content Area */
+        .main-content { 
+            display: grid; 
+            grid-template-columns: 250px 1fr; 
+            gap: 2rem; 
+            padding: 2rem 0; 
+            flex: 1;
+        }
+
+        /* Sidebar Menu */
+        .sidebar { 
+            background: var(--sidebar-bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+        .sidebar-title {
+            color: var(--navy-blue);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--patriotic-red);
+        }
+        .sidebar-menu { 
+            list-style: none; 
+        }
+        .sidebar-menu li { 
+            margin-bottom: 0.5rem; 
+            border-left: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+        .sidebar-menu li:hover { 
+            border-left-color: var(--patriotic-red);
+            background: var(--light-blue);
+        }
+        .sidebar-menu a { 
+            display: block; 
+            padding: 0.75rem 1rem; 
+            color: var(--navy-blue); 
+            text-decoration: none; 
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        .sidebar-menu a:hover { 
+            color: var(--patriotic-red); 
+        }
+
+        /* Content Area */
+        .content-area { 
+            background: var(--white);
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Quick Links Grid */
+        .quick-links-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+            gap: 1.5rem; 
+            margin: 2rem 0;
+        }
+        .quick-link-card { 
+            background: var(--white); 
+            padding: 1.5rem; 
+            border-radius: 8px; 
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--medium-blue);
+            transition: all 0.3s ease;
+        }
+        .quick-link-card:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            border-top-color: var(--patriotic-red);
+        }
+        .quick-link-card h3 { 
+            color: var(--navy-blue); 
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+        .quick-link-card p { 
+            color: #666; 
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        .quick-link-card a { 
+            display: inline-block;
+            background: var(--medium-blue);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+        .quick-link-card a:hover { 
+            background: var(--patriotic-red);
+        }
+
+        /* Documents Section */
+        .documents-section { 
+            margin-top: 3rem; 
+            padding-top: 2rem;
+            border-top: 1px solid #e0e0e0;
+        }
+        .documents-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+            gap: 1rem; 
+            margin-top: 1.5rem;
+        }
+        .document-item { 
+            background: var(--light-gray); 
+            padding: 1rem; 
+            border-radius: 6px;
+            border-left: 3px solid var(--medium-blue);
+        }
+        .document-item:hover { 
+            border-left-color: var(--patriotic-red);
+            background: #e9ecef;
+        }
+        .document-item a { 
+            color: var(--navy-blue); 
+            text-decoration: none;
+            font-weight: 500;
+            display: block;
+        }
+        .document-item a:hover { 
+            color: var(--patriotic-red); 
+        }
+        .doc-date { 
+            font-size: 0.8rem; 
+            color: #666; 
+            margin-top: 0.25rem;
+        }
+
         /* Quick Tasks Section */
         .quick-tasks { padding: 3rem 0; background: var(--white); }
-        .section-title { text-align: center; margin-bottom: 2rem; color: var(--navy-blue); position: relative; }
+        .section-title { 
+            color: var(--navy-blue); 
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
         .section-title:after {
             content: '';
             display: block;
-            width: 80px;
+            width: 60px;
             height: 4px;
             background: var(--patriotic-red);
-            margin: 0.5rem auto;
+            margin-top: 0.5rem;
             border-radius: 2px;
         }
         .task-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
@@ -114,7 +253,7 @@
         .task-card p { color: #666; font-size: 0.95rem; }
 
         /* News & Events Section */
-        .news-events { padding: 3rem 0; background: var(--light-gray); flex: 1; }
+        .news-events { padding: 3rem 0; background: var(--light-gray); }
         .content-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; }
         .news-item, .event-item { 
             background: var(--white); 
@@ -143,7 +282,7 @@
             background: var(--dark-gray); 
             color: #ecf0f1; 
             padding: 3rem 0 1rem;
-            margin-top: auto; /* This pushes footer to bottom */
+            margin-top: auto;
         }
         .footer-content { 
             display: grid; 
@@ -173,13 +312,17 @@
         }
 
         /* Mobile Responsiveness */
+        @media (max-width: 992px) {
+            .main-content { grid-template-columns: 1fr; }
+            .sidebar { order: 2; }
+            .content-area { order: 1; }
+            .content-grid { grid-template-columns: 1fr; }
+        }
         @media (max-width: 768px) {
             .nav-links { flex-direction: column; }
             .nav-links li { padding: 0.8rem; text-align: center; }
-            .content-grid { grid-template-columns: 1fr; }
-            .hero h1 { font-size: 2rem; }
-            .search-box { flex-direction: column; }
             .search-box input, .search-box button { width: 100%; }
+            .quick-links-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -213,88 +356,200 @@
     <section class="hero">
         <div class="container">
             <h1>Welcome to Washakie County</h1>
-            <p>Find information, services, and news for our community.</p>
-            <div class="search-box">
-                <input type="text" placeholder="Search for services, forms, or information...">
-                <button>Search</button>
             </div>
         </div>
     </section>
 
-    <!-- QUICK TASKS -->
-    <section class="quick-tasks">
-        <div class="container">
-            <h2 class="section-title">Popular Services</h2>
-            <div class="task-grid">
-                <div class="task-card">
-                    <div class="icon">💵</div>
-                    <h3>Pay Property Tax</h3>
-                    <p>Pay your taxes online quickly and securely.</p>
-                </div>
-                <div class="task-card">
-                    <div class="icon">📋</div>
-                    <h3>Get a Permit</h3>
-                    <p>Apply for building, planning, and other permits.</p>
-                </div>
-                <div class="task-card">
-                    <div class="icon">🗳️</div>
-                    <h3>Elections & Voting</h3>
-                    <p>Find polling places, candidates, and results.</p>
-                </div>
-                <div class="task-card">
-                    <div class="icon">⚠️</div>
-                    <h3>Report a Concern</h3>
-                    <p>Report a road issue, code violation, or other problem.</p>
-                </div>
-                <div class="task-card">
-                    <div class="icon">📄</div>
-                    <h3>View County Code</h3>
-                    <p>Access the official County ordinances and laws.</p>
-                </div>
-                <div class="task-card">
-                    <div class="icon">🤝</div>
-                    <h3>Commission Meetings</h3>
-                    <p>Find agendas, minutes, and watch live streams.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- MAIN CONTENT AREA -->
+    <div class="container main-content">
+        <!-- SIDEBAR MENU -->
+        <aside class="sidebar">
+            <h3 class="sidebar-title">County Departments & Services</h3>
+            <ul class="sidebar-menu">
+                <li><a href="#">Welcome</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Landfill</a></li>
+                <li><a href="https://www.washakiecountywy.gov/directory">Directory</a></li>
+                <li><a href="https://www.washakiecountywy.gov/employment">Employment</a></li>
+                <li><a href="#">Legal/Public Notices</a></li>
+                <li><a href="#">Commissioners</a></li>
+                <li><a href="#">Assessor</a></li>
+                <li><a href="#">Attorney</a></li>
+                <li><a href="#">Board Members</a></li>
+                <li><a href="#">Building Maintenance</a></li>
+                <li><a href="#">Clerk</a></li>
+                <li><a href="#">Clerk of District Court</a></li>
+                <li><a href="#">Community Calendar</a></li>
+                <li><a href="#">Coroner</a></li>
+                <li><a href="#">Data Processing</a></li>
+                <li><a href="#">Extension Office</a></li>
+                <li><a href="#">Homeland Security</a></li>
+                <li><a href="https://www.washakiecountywy.gov/our-community">Our Community</a></li>
+                <li><a href="#">Outdoor Warning Sirens</a></li>
+                <li><a href="#">Planner</a></li>
+                <li><a href="#">Public Health</a></li>
+                <li><a href="#">Public Records Request</a></li>
+                <li><a href="#">Road & Bridge</a></li>
+                <li><a href="#">Sheriff</a></li>
+                <li><a href="#">Treasurer</a></li>
+                <li><a href="#">Victim/Witness Coordinator</a></li>
+                <li><a href="#">Youth Alternatives</a></li>
+                <li><a href="#">Diversion Programs</a></li>
+                <li><a href="#">Grant Programs</a></li>
+                <li><a href="#">Washakie County</a></li>
+            </ul>
+        </aside>
 
-    <!-- NEWS & EVENTS -->
-    <section class="news-events">
-        <div class="container">
-            <div class="content-grid">
-                <div class="news">
-                    <h2 class="section-title">News & Announcements</h2>
-                    <div class="news-item">
-                        <h3>Public Hearing on Proposed Budget</h3>
-                        <p class="date">Posted: September 25, 2023</p>
-                        <p>The Board of County Commissioners will hold a public hearing on the proposed FY2024 budget on October 10th.</p>
-                        <a href="#">Read More &raquo;</a>
-                    </div>
-                    <div class="news-item">
-                        <h3>County Offices Closed for Labor Day</h3>
-                        <p class="date">Posted: August 28, 2023</p>
-                        <p>All non-essential County offices will be closed on Monday, September 4th.</p>
-                        <a href="#">Read More &raquo;</a>
-                    </div>
+        <!-- CONTENT AREA -->
+        <main class="content-area">
+            <h2 class="section-title">Important Links & Resources</h2>
+            
+            <!-- Quick Links Grid -->
+            <div class="quick-links-grid">
+                <div class="quick-link-card">
+                    <h3>Commissioner's Agenda</h3>
+                    <p>View current and past commissioner meeting agendas</p>
+                    <a href="https://www.washakiecountywy.gov/commissioners/agenda" target="_blank">View Agenda</a>
                 </div>
-                <div class="events">
-                    <h2 class="section-title">Upcoming Events</h2>
-                    <div class="event-item">
-                        <h3>Planning & Zoning Meeting</h3>
-                        <p class="date">October 5, 2023 | 5:30 PM</p>
-                        <p>County Courthouse - Room 102</p>
+                <div class="quick-link-card">
+                    <h3>Map Server</h3>
+                    <p>Access interactive county maps and property information</p>
+                    <a href="https://www.washakiecountywy.gov/assessor/map-server" target="_blank">Access Maps</a>
+                </div>
+                <div class="quick-link-card">
+                    <h3>Sales Tax License Calculator</h3>
+                    <p>Calculate sales tax licensing fees</p>
+                    <a href="https://www.washakiecountywy.gov/treasurer/sales-tax-licensing-calculator" target="_blank">Calculate Tax</a>
+                </div>
+                <div class="quick-link-card">
+                    <h3>iTax Payment System</h3>
+                    <p>Pay property taxes and view tax information online</p>
+                    <a href="https://itax.tylertech.com/WashakieWY/" target="_blank">Pay Taxes</a>
+                </div>
+                <div class="quick-link-card">
+                    <h3>Community Links</h3>
+                    <p>Resources and information about our community</p>
+                    <a href="https://www.washakiecountywy.gov/our-community" target="_blank">Community Info</a>
+                </div>
+                <div class="quick-link-card">
+                    <h3>Public Records Request</h3>
+                    <p>Submit a request for public records</p>
+                    <a href="https://drive.google.com/file/d/1PYMgYpioIVMEy-5XjXJ0jmYjFEPCo3Pp/view" target="_blank">Request Form</a>
+                </div>
+            </div>
+
+            <!-- Documents Section -->
+            <div class="documents-section">
+                <h3 class="section-title">Public Notices & Documents</h3>
+                <div class="documents-grid">
+                    <div class="document-item">
+                        <a href="https://drive.google.com/file/d/1n5kfOaBsImU4yJLxO5NrQFvJbwqzW1Fo/view" target="_blank">
+                            DEQ Public Notice
+                        </a>
+                        <div class="doc-date">Environmental Quality Department</div>
                     </div>
-                    <div class="event-item">
-                        <h3>Free Flu Shot Clinic</h3>
-                        <p class="date">October 15, 2023 | 9 AM - 1 PM</p>
-                        <p>Health Department Main Office</p>
+                    <div class="document-item">
+                        <a href="https://drive.google.com/file/d/1v1l7QBRyqrNmeGTNeBPDqAor7SeRUIBZ/view?usp=sharing" target="_blank">
+                            NOTICE OF APPLICATION FOR RENEWAL OF RETAIL LIQUOR LICENSES AND MICROBREWERY LICENSE
+                        </a>
+                        <div class="doc-date">Public Notice</div>
                     </div>
                 </div>
             </div>
+
+            <!-- Quick Tasks Section -->
+            <div class="quick-tasks">
+                <h2 class="section-title">Popular Services</h2>
+                <div class="task-grid">
+                    <div class="task-card">
+                        <div class="icon">💵</div>
+                        <h3>Pay Property Tax</h3>
+                        <p>Pay your taxes online quickly and securely.</p>
+                    </div>
+                    <div class="task-card">
+                        <div class="icon">📋</div>
+                        <h3>Get a Permit</h3>
+                        <p>Apply for building, planning, and other permits.</p>
+                    </div>
+                    <div class="task-card">
+                        <div class="icon">🗳️</div>
+                        <h3>Elections & Voting</h3>
+                        <p>Find polling places, candidates, and results.</p>
+                    </div>
+                    <div class="task-card">
+                        <div class="icon">⚠️</div>
+                        <h3>Report a Concern</h3>
+                        <p>Report a road issue, code violation, or other problem.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- News & Events Section -->
+            <section class="news-events">
+                <div class="content-grid">
+                    <div class="news">
+                        <h2 class="section-title">News & Announcements</h2>
+                        <div class="news-item">
+                            <h3>Public Hearing on Proposed Budget</h3>
+                            <p class="date">Posted: September 25, 2023</p>
+                            <p>The Board of County Commissioners will hold a public hearing on the proposed FY2024 budget on October 10th.</p>
+                            <a href="#">Read More &raquo;</a>
+                        </div>
+                        <div class="news-item">
+                            <h3>County Offices Closed for Labor Day</h3>
+                            <p class="date">Posted: August 28, 2023</p>
+                            <p>All non-essential County offices will be closed on Monday, September 4th.</p>
+                            <a href="#">Read More &raquo;</a>
+                        </div>
+                    </div>
+                    <div class="events">
+                        <h2 class="section-title">Upcoming Events</h2>
+                        <div class="event-item">
+                            <h3>Planning & Zoning Meeting</h3>
+                            <p class="date">October 5, 2023 | 5:30 PM</p>
+                            <p>County Courthouse - Room 102</p>
+                        </div>
+                        <div class="event-item">
+                            <h3>Free Flu Shot Clinic</h3>
+                            <p class="date">October 15, 2023 | 9 AM - 1 PM</p>
+                            <p>Health Department Main Office</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer Documents Section -->
+    <div class="container" style="margin: 2rem auto; padding: 0 1rem;">
+        <div class="documents-grid" style="grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));">
+            <div class="document-item">
+                <a href="https://drive.google.com/file/d/1jbzB-2X_SHL26EstPFB-mgHY3FPI61Q5/view" target="_blank">
+                    Washakie County Burning
+                </a>
+            </div>
+            <div class="document-item">
+                <a href="https://drive.google.com/file/d/1jbzB-2X_SHL26EstPFB-mgHY3FPI61Q5/view" target="_blank">
+                    Resolution 326
+                </a>
+            </div>
+            <div class="document-item">
+                <a href="https://drive.google.com/file/d/1-t_Q4voaTuFg-r6IFH9SHjhFcYOtpeVy/view" target="_blank">
+                    Washakie County Voucher
+                </a>
+            </div>
+            <div class="document-item">
+                <a href="https://drive.google.com/file/d/1e_gtUC1tHf-eaQCe_VLIf29P8gBao3S2/view?usp=sharing" target="_blank">
+                    Washakie County Grants Voucher
+                </a>
+            </div>
+            <div class="document-item">
+                <a href="https://drive.google.com/file/d/16z-dOJX6SyTU7e7ryPawHotxMQYJDwAj/view" target="_blank">
+                    Washakie County Holiday Closure Schedule
+                </a>
+            </div>
         </div>
-    </section>
+    </div>
 
     <!-- FOOTER -->
     <footer class="main-footer">
@@ -318,7 +573,6 @@
                 <div class="footer-section">
                     <h4>Stay Connected</h4>
                     <p>Follow us on social media for updates.</p>
-                    <!-- Social Media Icons would go here -->
                 </div>
             </div>
             <div class="footer-bottom">
